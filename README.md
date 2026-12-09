@@ -8,8 +8,7 @@ a checkout:
     helm install chudmax-engine .
 
 The chart moved here from the `urmanac/chudmax-mcp` workbench at the phase-10
-publishing milestone (spec: helix-specs `design/tasks/000901_chudmax-k8s-phase-10/`;
-plan: T-0037 phase 10). The umbrella chart's `engine` dependency now resolves
+publishing milestone. The umbrella chart's `engine` dependency now resolves
 this published reference instead of an in-tree subchart.
 
 The ChudMax engine runs where it runs (the GPU host) and is never containerized.
@@ -60,3 +59,12 @@ on kind (the umbrella's rehearsal) and the real engine on the platform
 - The address is values-driven and effectively required: CI templates use RFC
   5737 documentation IPs (`203.0.113.10`); a real LAN address never enters a
   public artifact.
+
+## License
+
+Apache License 2.0 — see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE).
+Copyright 2026 The Urmanac Authors.
+
+The chart includes no third-party code. The Helm test hook's image
+(`curlimages/curl`) is referenced by name and pulled at test time; it is not
+redistributed here and stays under its own license.

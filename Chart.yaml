@@ -8,6 +8,10 @@ type: application
 version: 0.1.0
 appVersion: "0.1.0"
 
-# GHCR links the published chart package to this repo via this annotation.
+# GHCR links the published chart package to this repo via the source
+# annotation; the two license annotations carry the SPDX id of LICENSE (Helm
+# copies chart annotations onto the pushed OCI manifest).
 annotations:
   org.opencontainers.image.source: https://github.com/urmanac/chudmax-engine
+  org.opencontainers.image.licenses: Apache-2.0
+  artifacthub.io/license: Apache-2.0
