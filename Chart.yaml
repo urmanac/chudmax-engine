@@ -5,7 +5,7 @@ description: >-
   at the external engine's address. Renders NO workload — the engine stays where
   it runs (the GPU host); the Service is its stable in-cluster name.
 type: application
-version: 0.1.0
+version: 0.1.1
 appVersion: "0.1.0"
 
 # GHCR links the published chart package to this repo via the source
